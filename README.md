@@ -1,0 +1,1 @@
+# Pertemuan12-soal1-2
